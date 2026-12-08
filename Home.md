@@ -2,7 +2,7 @@ This wiki is created for letting people know more basic knowledge of DQ9 grottoe
 
 - Grotto [[Name]], [[Level]], [[Type]], [[SMR]], [[Depth]], [[Boss]]
 - [[Rank]], [[Seed]], [[Location]], [[Base Quality]]
-- [[ElistOfs]], [[Wandering Monster Bug Floor]]
+- [[ElistOfs]], [[Wandering Monster Bug Floor]] (No-enemy, Only, Reduced, etc.)
 - [[Nipple]] (Inaccessible Chest), [[Chamber]], [[Softlock]]
 - [[Multibug]]
 - [[Chest Timer]], [[Marathon]], [[Quickload]], [[Taikan]], [[PPAP]]
