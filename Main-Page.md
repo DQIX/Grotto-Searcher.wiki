@@ -1,14 +1,13 @@
-# Grotto Searcher Wiki
-
 This wiki is created for letting people know more basic knowledge of DQ9 grottoes.
 
-- Grotto Name, Level, Type, SMR, Depth, Boss
-- Rank, Seed, Location, Base Quality
-- ElistOfs, Wandering Monster Bug Floor
-- Nipple (Inaccessible Chest), Chamber, Softlock
-- Multibug
-- Chest Timer, Marathon, Quickload, Taikan, PPAP
-- Map Method
+- Grotto [[Name]], [[Level]], [[Type]], [[SMR]], [[Depth]], [[Boss]]
+- [[Rank]], [[Seed]], [[Location]], [[Base Quality]]
+- [[ElistOfs]], [[Wandering Monster Bug Floor]]
+- [[Nipple]] (Inaccessible Chest), [[Chamber]], [[Softlock]]
+- [[Multibug]]
+- [[Chest Timer]], [[Marathon]], [[Quickload]], [[Taikan]], [[PPAP]]
+- [[Map Method]]
+- [[AT]]
 
 # References
 
