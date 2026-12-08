@@ -9,15 +9,15 @@ This wiki is created for letting people know more basic knowledge of DQ9 grottoe
 - [[Map Method]]
 - [[AT]]
 
-日本語の入口はこちら
+日本語のページはこちら
 
-- [[地図名>Name]], [[Lv>Level]], [[地形>Type]], [[B1F敵ランク>SMR]], [[階層数(深さ)>Depth]], [[ボス>Boss]]
-- [[Rank]], [[Seed]], [[場所>Location]], [[Base値>Base Quality]]
-- [[ElistOfs]], [[特殊フロア>Wandering Monster Bug Floor]] (敵無、オンリー、敵減 など)
-- [[乳首>Nipple]] (取れない宝箱), [[イケない通路>Chamber]], [[危険？ハマる地図>Softlock]]
-- [[マルチバグ>Multibug]]
-- [[中断技タイマー>Chest Timer]], [[マラソン>Marathon]], [[中断即開・一人旅>Quickload]], [[体感・整列体感>Taikan]], [[PPAP]]
-- [[地図法>Map Method]]
+- [[地図名]], [[Lv]], [[地形]], [[B1F敵ランク]], [[階層数]] (深さ), [[ボス]]
+- [[RANK]], [[SEED]], [[場所]], [[Base値]]
+- [[ElistOfs]], [[特殊フロア]] (敵無、オンリー、敵減 など)
+- [[乳首]] (取れない宝箱), [[イケない通路]], [[危険？ハマる地図]]
+- [[マルチバグ]]
+- [[中断技]]タイマー, [[マラソン]], [[中断即開]]・[[一人旅]], [[体感]]・[[整列体感]], [[PPAP]]
+- [[地図法]]
 - [[AT]]
 
 # References
